@@ -1,0 +1,13 @@
+name: Fake Fail
+
+on:
+  workflow_dispatch: # Start by button only
+
+jobs:
+  fail-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Force failure
+        run: |
+          echo "Fail forcely..."
+          exit 1
